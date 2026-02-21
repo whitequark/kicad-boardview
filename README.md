@@ -12,13 +12,38 @@ _KiCad to Boardview exporter_ uses the [pcbnew plugin interface][pcbplugin]. It 
 
 [pcbplugin]: https://dev-docs.kicad.org/en/apis-and-binding/pcbnew/
 
-## Usage
+## Usage CLI
 
 Run the exporter as follows:
 
     ./pcbnew2boardview.py example/example.kicad_pcb example/example.brd
 
 This will read the PCB layout from `example/example.kicad_pcb` and write it to `example/example.brd`.
+
+
+### Installation
+
+1. Download or clone this repository.
+2. Copy the plugin folder into your KiCad plugins directory:
+
+```
+Documents/KiCad/9.0/scripting/plugins
+```
+
+3. Restart KiCad.
+
+### Usage in KiCad
+
+1. Open your PCB in KiCad.
+2. Navigate to:
+
+```
+PCB Editor → Tools → External Plugins → Export Boardview
+```
+
+3. The plugin will generate a `.brd` boardview file next to your `.kicad_pcb` file.
+
+---
 
 ## Examples
 

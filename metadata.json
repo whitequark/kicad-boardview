@@ -1,0 +1,15 @@
+{
+  "name": "Boardview Exporter",
+  "description": "Export KiCad PCB files to OpenBoardView BRD format",
+  "version": "1.0.0",
+  "author": "Joan Bono & Hardip Jasani",
+  "license": "MIT",
+  "homepage": "https://github.com/joanbono/awesome-kicad",
+  "kicad_version": "9.0",
+  "tags": [
+    "boardview",
+    "repair",
+    "export",
+    "openboardview"
+  ]
+}
